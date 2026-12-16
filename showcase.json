@@ -30,7 +30,7 @@
       "name": "CallShield",
       "platform": "Android",
       "image": "assets/showcase/callshield.jpg",
-      "imageAlt": "CallShield: spam calls stop before they ring, with no subscription. Three phone screens showing a number lookup, the protection dashboard and blocked calls.",
+      "imageAlt": "Four CallShield screens: protection status on the home tab, the caller ID popup for an incoming call, a number lookup flagged as spam, and the blocked calls list.",
       "pitch": "Blocks spam calls and flags spam texts with an on-device model and a signed database of 51,000+ numbers. No API keys and no subscription.",
       "downloads": "4,000+"
     },
@@ -39,7 +39,7 @@
       "name": "OpenLumen",
       "platform": "Android",
       "image": "assets/showcase/openlumen.jpg",
-      "imageAlt": "OpenLumen: change the display, not a layer on top. Three phone screens showing the display driver picker, the filter's sliders and a sunset schedule.",
+      "imageAlt": "Three OpenLumen screens: the filter's intensity and contrast sliders, the display driver picker, and a sunset to sunrise schedule in the light theme.",
       "pitch": "A screen color filter that changes the display itself instead of painting a layer on top. Warm the screen on a schedule or fix a panel's color cast, fully offline.",
       "downloads": "1,400+"
     },
@@ -48,7 +48,7 @@
       "name": "SwiftFloris",
       "platform": "Android",
       "image": "assets/showcase/swiftfloris.jpg",
-      "imageAlt": "SwiftFloris: SwiftKey-style typing with zero cloud. The keyboard's emoji panel and letter layout in a dark theme.",
+      "imageAlt": "Three SwiftFloris screens: typing in the preview field with word suggestions, the emoji panel, and the settings list.",
       "pitch": "A SwiftKey-style keyboard built on FlorisBoard, with no internet permission at all. Import your SwiftKey or Gboard dictionary and it all stays on your phone.",
       "downloads": "1,300+"
     },
@@ -57,7 +57,7 @@
       "name": "Rclone Browser NG",
       "platform": "Windows, macOS, Linux",
       "image": "assets/showcase/rclonebrowserng.jpg",
-      "imageAlt": "Rclone Browser NG: every cloud drive in one window, powered by rclone. Two desktop windows showing a remote's files and the list of configured remotes.",
+      "imageAlt": "Rclone Browser NG's main window, browsing the folders and files on a remote.",
       "pitch": "A desktop app for rclone that picks up where the abandoned RcloneBrowser left off. Browse any remote, encrypted ones included, while transfers run in the background.",
       "downloads": null
     },
@@ -66,7 +66,7 @@
       "name": "AppManagerNG",
       "platform": "Android",
       "image": "assets/showcase/appmanagerng.jpg",
-      "imageAlt": "AppManagerNG: know what is installed, control what it can do. Phone screens showing the app list and permission inspector.",
+      "imageAlt": "Four AppManagerNG screens: the app list, an app's details, the permission inspector and the 1-click ops menu.",
       "pitch": "See every app on your phone and what it can reach. Freeze or remove the bloat and back up the rest, with or without root.",
       "downloads": "13,000+"
     },
@@ -75,7 +75,7 @@
       "name": "SnapCrop",
       "platform": "Android",
       "image": "assets/showcase/snapcrop.jpg",
-      "imageAlt": "SnapCrop: screenshots cropped clean, automatically. Three phone screens showing the screenshot library, the home screen's quick actions and the editor.",
+      "imageAlt": "Three SnapCrop screens: home with screenshot monitoring on, the editor cropping a new screenshot, and the library.",
       "pitch": "Catches each screenshot as you take it and opens it in an editor with the status and nav bars already cropped off. Scrolling capture and automatic redaction of sensitive text are free.",
       "downloads": null
     },
@@ -84,7 +84,7 @@
       "name": "HushFacebook Web",
       "platform": "Browser",
       "image": "assets/showcase/hushfacebookweb.jpg",
-      "imageAlt": "HushFacebook Web: a quieter Facebook feed. The same feed twice, first with an ad at the top, then with the Calm theme on and the ad and a suggested post folded into short notes.",
+      "imageAlt": "The HushFacebook Web settings panel on its overview page, with quick setups and a card for each settings page.",
       "pitch": "Takes ads and suggested posts out of Facebook in a desktop browser, and adds downloads and privacy switches. Runs as a userscript or a Chrome extension.",
       "downloads": "3,000+"
     },
@@ -93,7 +93,7 @@
       "name": "ZeusWatch",
       "platform": "Android",
       "image": "assets/showcase/zeuswatch.jpg",
-      "imageAlt": "ZeusWatch: weather with a second opinion. Two phone screens showing today's forecast and a comparison of two places across forecast models.",
+      "imageAlt": "Four ZeusWatch screens: today's forecast, the hourly forecast, the radar map and a weather comparison between two places.",
       "pitch": "Weather with a second opinion. Put forecast providers side by side to see where the models disagree, then keep the sources you trust. No account needed.",
       "downloads": "1,300+"
     },
@@ -102,7 +102,7 @@
       "name": "AlarmClockXtreme",
       "platform": "Android",
       "image": "assets/showcase/alarmclockxtreme.jpg",
-      "imageAlt": "AlarmClockXtreme: wake up, stay up. A phone showing the alarm list, with a weather screen behind it.",
+      "imageAlt": "Four AlarmClockXtreme screens: the alarm list, the alarm editor, the Today weather screen and the timer.",
       "pitch": "An alarm clock for heavy sleepers. Exact scheduling and 30 dismiss challenges get you up and keep you up, with no ads and no account.",
       "downloads": "2,000+"
     },
@@ -111,7 +111,7 @@
       "name": "OpenNetLimit",
       "platform": "Windows",
       "image": "assets/showcase/opennetlimit.jpg",
-      "imageAlt": "OpenNetLimit: know what uses your connection, control what it can use. The Windows app showing live throughput and per-application bandwidth limits.",
+      "imageAlt": "OpenNetLimit's main window, with live download and upload throughput above the per-app table and its bandwidth limits.",
       "pitch": "See which apps are using your connection, then cap the ones that hog it. Per-app limits, traffic history, quotas and schedules on Windows.",
       "downloads": "1,100+"
     }
